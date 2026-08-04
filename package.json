@@ -1,9 +1,9 @@
 {
-  "name": "ia-novak",
-  "version": "1.0.0",
+  "name": "novak-site-lab",
+  "version": "3.0.0",
   "private": true,
   "scripts": {
     "start": "python3 -m http.server 3000",
-    "check": "node --check app.js"
+    "check": "node --check assets/site.js && node scripts/check.mjs"
   }
 }
